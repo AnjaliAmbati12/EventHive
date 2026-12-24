@@ -1,0 +1,47 @@
+Sample event details
+
+You can use these values for your first test event.
+Event Title	TechFest 2026
+Description	A campus technology and innovation event.
+Category	Technical
+Date	Choose a future date
+Time	10:00 AM
+Venue	College Auditorium
+
+Organizer account:
+- Email: demo.student2026@gmail.com
+- Password: student123
+
+Student demo account
+
+Email: student1@gmail.com
+
+Password: Student@123
+
+git remote add origin https://github.com/AnjaliAmbati12/EventHive.git
+
+https://eventhive-backend-drgl.onrender.com
+
+eventhive-virid.vercel.app
+
+
+
+
+
+
+
+Document formatting
+Use these settings throughout the report unless your college provides a different format.
+Element	Formatting
+Page size	A4
+Margins	1 inch on all sides
+Font	Times New Roman
+Normal content	12 pt
+Chapter heading	16 pt, bold, uppercase, centered
+Main section heading	14 pt, bold
+Subsection heading	12 pt, bold
+Line spacing	1.5
+Paragraph alignment	Justified
+Paragraph spacing	6 pt after
+Image captions	10 pt, italic, centered
+Page numbers	Bottom of page
